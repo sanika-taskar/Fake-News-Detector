@@ -100,3 +100,13 @@ using machine learning techniques trained on labeled news data.
 - `tfidf_Vectorizer.pkl` – TF-IDF vectorizer  
 
 ---
+
+## 🛠️ Tech Stack
+
+- Python  
+- Pandas, NumPy  
+- Scikit-learn  
+- TF-IDF Vectorization  
+- Flask  
+- HTML, CSS  
+- GitHub  
