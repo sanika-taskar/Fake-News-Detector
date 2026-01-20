@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="main">
+        <div class="headline">
+        <h1>Empowering Users to Identify Fake News Instantly</h1>
+        <h4>Input news content , get accurate prediction , and stop yhe spread of misinformation</h4>
+    </div>
+<div class="wrapper">
+    <div class="card">
+        <h1>📰 Fake News Detector</h1>
+        <p class="subtitle">AI-powered news authenticity checker</p>
+
+        <form method="POST">
+            <textarea name="news" placeholder="Paste news article or headline here..." required>{{news}}</textarea>
+            <button type="submit">Analyze News</button>
+        </form>
+
+       {% if result %}
+        {% if result == "REAL NEWS" %}
+            <div class="result real">{{ result }}</div>
+        {% else %}
+            <div class="result fake">{{ result }}</div>
+        {% endif %}
+    {% endif %}
+
+    </div>
+  
+</div>
+
+</div>
+
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.main {
+    width: 100%;
+    max-width: 1100px;
+    padding: 40px 20px;
+}
+
+/* Headline section */
+.headline {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.headline h1 {
+    /* margin-top: 50px; */
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.headline h4 {
+    font-size: 18px;
+    font-weight: 300;
+    opacity: 0.85;
+    margin-bottom: 5px;
+}
+
+/* Wrapper */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Purple main card */
+.card {
+    width: 100%;
+    max-width: 900px;
+    padding: 45px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #3a0a6a, #5a189a, #7b2cbf);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65);
+    color: white;
+    text-align: center;
+}
+
+/* Card title */
+.card h1 {
+    color: bisque;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 28px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 240px;
+    padding: 18px;
+    border-radius: 14px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+    background: #ffffff;
+    color: #222;
+}
+
+textarea:focus {
+    background: #f5f3ff;
+    box-shadow: 0 0 0 4px rgba(123, 44, 191, 0.45);
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 26px;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #9d4edd, #7b2cbf);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* Result badge */
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 16px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Real / Fake */
+.real {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.fake {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
